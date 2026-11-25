@@ -1,3 +1,6 @@
+*{
+    box-sizing: border-box;
+}
 :root{
 font-size: 15px
 
@@ -21,6 +24,7 @@ main{
     border-image: linear-gradient(to right, cyan, rgb(255, 139, 240));
     border-image-slice: 1;
     font-family: "Comic Relief", system-ui;
+    display: block;
 }
 /* #paragraf_wiekszy{
     font-size: 2em;
@@ -131,7 +135,23 @@ ul{
 .pietnascie{
     list-style-type: lower-greek;
 }
-
+.watroba{
+    display:flex;
+    align-items:flex-start;
+    gap: 20px;
+    margin: 0;
+}
+.watroba img{
+    width:200px;
+    height: auto;
+}
+.watroba blockquote{
+    margin-left: 0;
+}
+.lista-cwiczenia ul{
+    list-style-type:"- ";
+    display:block;
+}
 /*#- odwołanie do identyfikatora . - odwołanie do klasy*/
 /* em bierze rozmiar fontu od najbliższego rodzica z rem z roota */
 /* najlepiej stylować w style.css (osobnym pliku), a nie w indeksie*/
