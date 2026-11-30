@@ -152,6 +152,10 @@ ul{
     list-style-type:"- ";
     display:block;
 }
+img: active{
+    height: max-content;
+    width: max-content;
+}
 /*#- odwołanie do identyfikatora . - odwołanie do klasy*/
 /* em bierze rozmiar fontu od najbliższego rodzica z rem z roota */
 /* najlepiej stylować w style.css (osobnym pliku), a nie w indeksie*/
