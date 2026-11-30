@@ -152,7 +152,7 @@ ul{
     list-style-type:"- ";
     display:block;
 }
-img: active{
+img:active{
     height: max-content;
     width: max-content;
 }
